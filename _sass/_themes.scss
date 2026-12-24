@@ -1,42 +1,46 @@
 /*******************************************************************************
- * Themes
+ * Themes — Editorial Scientific Palette (Light & Dark)
  ******************************************************************************/
 
 :root {
   --global-bg-color: #{$white-color};
+  --global-surface-color: #F1F5F3;
+  --global-navbar-bg: rgba(250, 251, 249, 0.86);
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #{$black-color};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$purple-color};
-  --global-hover-color: #{$purple-color};
-  --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-dark};
-  --global-footer-text-color: #{$grey-color-light};
-  --global-footer-link-color: #{$white-color};
+  --global-theme-color: #{$teal-color};
+  --global-hover-color: #{$teal-color-dark};
+  --global-hover-text-color: #{$pure-white};
+  --global-theme-subtle: rgba(15, 107, 94, 0.08);
+  --global-theme-border: rgba(15, 107, 94, 0.24);
+  --global-footer-bg-color: transparent;
+  --global-footer-text-color: #{$grey-color};
+  --global-footer-link-color: #{$black-color};
   --global-distill-app-color: #{$grey-color};
-  --global-divider-color: rgba(0,0,0,.1);
-  --global-card-bg-color: #{$white-color};
+  --global-divider-color: rgba(22, 30, 28, 0.09);
+  --global-card-bg-color: #{$pure-white};
+  --global-shadow-sm: 0 1px 3px rgba(15, 23, 20, 0.04), 0 1px 2px rgba(15, 23, 20, 0.03);
+  --global-shadow-md: 0 10px 30px rgba(15, 23, 20, 0.07);
 
-  --global-tip-block: #42b983;
-  --global-tip-block-bg: #e2f5ec;
-  --global-tip-block-text: #215d42;
-  --global-tip-block-title: #359469;
-  --global-warning-block: #e7c000;
-  --global-warning-block-bg: #fff8d8;
-  --global-warning-block-text: #6b5900;
-  --global-warning-block-title: #b29400;
-  --global-danger-block: #c00;
-  --global-danger-block-bg: #ffe0e0;
-  --global-danger-block-text: #600;
-  --global-danger-block-title: #c00;
+  --global-tip-block: #0F6B5E;
+  --global-tip-block-bg: #E6F4F1;
+  --global-tip-block-text: #0A4E44;
+  --global-tip-block-title: #0F6B5E;
+  --global-warning-block: #D97706;
+  --global-warning-block-bg: #FEF3C7;
+  --global-warning-block-text: #78350F;
+  --global-warning-block-title: #B45309;
+  --global-danger-block: #C93B3B;
+  --global-danger-block-bg: #FEE2E2;
+  --global-danger-block-text: #7F1D1D;
+  --global-danger-block-title: #B91C1C;
 
   .fa-sun {
-    display : none;
+    display: none;
   }
   .fa-moon {
-    padding-left: 10px;
-    padding-top: 12px;
-    display : block;
+    display: block;
   }
 
   .repo-img-light {
@@ -49,39 +53,43 @@
 
 html[data-theme='dark'] {
   --global-bg-color: #{$grey-color-dark};
+  --global-surface-color: #161F1D;
+  --global-navbar-bg: rgba(14, 19, 18, 0.85);
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #{$grey-color-light};
-  --global-text-color-light: #{$grey-color-light};
+  --global-text-color-light: #93A39E;
   --global-theme-color: #{$cyan-color};
-  --global-hover-color: #{$cyan-color};
-  --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-light};
-  --global-footer-text-color: #{$grey-color-dark};
-  --global-footer-link-color: #{$black-color};
-  --global-distill-app-color: #{$grey-color-light};
-  --global-divider-color: #424246;
+  --global-hover-color: #{$light-cyan-color};
+  --global-hover-text-color: #{$grey-color-dark};
+  --global-theme-subtle: rgba(79, 209, 184, 0.11);
+  --global-theme-border: rgba(79, 209, 184, 0.28);
+  --global-footer-bg-color: transparent;
+  --global-footer-text-color: #93A39E;
+  --global-footer-link-color: #{$grey-color-light};
+  --global-distill-app-color: #93A39E;
+  --global-divider-color: rgba(231, 236, 234, 0.10);
   --global-card-bg-color: #{$grey-900};
+  --global-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+  --global-shadow-md: 0 12px 32px rgba(0, 0, 0, 0.42);
 
-  --global-tip-block: #42b983;
-  --global-tip-block-bg: #e2f5ec;
-  --global-tip-block-text: #215d42;
-  --global-tip-block-title: #359469;
-  --global-warning-block: #e7c000;
-  --global-warning-block-bg: #fff8d8;
-  --global-warning-block-text: #6b5900;
-  --global-warning-block-title: #b29400;
-  --global-danger-block: #c00;
-  --global-danger-block-bg: #ffe0e0;
-  --global-danger-block-text: #600;
-  --global-danger-block-title: #c00;
+  --global-tip-block: #4FD1B8;
+  --global-tip-block-bg: rgba(79, 209, 184, 0.12);
+  --global-tip-block-text: #C7F5EC;
+  --global-tip-block-title: #4FD1B8;
+  --global-warning-block: #F59E0B;
+  --global-warning-block-bg: rgba(245, 158, 11, 0.12);
+  --global-warning-block-text: #FDE68A;
+  --global-warning-block-title: #FBBF24;
+  --global-danger-block: #F87171;
+  --global-danger-block-bg: rgba(248, 113, 113, 0.12);
+  --global-danger-block-text: #FECACA;
+  --global-danger-block-title: #F87171;
 
   .fa-sun {
-    padding-left: 10px;
-    padding-top: 12px;
-    display : block;
+    display: block;
   }
   .fa-moon {
-    display : none;
+    display: none;
   }
 
   .repo-img-light {

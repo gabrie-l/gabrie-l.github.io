@@ -1,24 +1,33 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle:
+subtitle: PhD Student · Tri-Institutional Computational Biology &amp; Medicine<br><span class="subtitle-institutions">Cornell · Memorial Sloan Kettering · Rockefeller</span>
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>New York, NY</p>
+    <p class="profile-location"><i class="fa-solid fa-location-dot"></i> New York, NY</p>
 
-news: false # includes a list of news items
-latest_posts: false # includes a list of the newest posts
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+research_areas:
+  - Geometric Deep Learning
+  - Spatial Transcriptomics
+  - Single-Cell Biology
+  - Generative Models
+  - Computational Pathology
+
+news: true
+latest_posts: false
+selected_papers: true
+social: false
 ---
 
-Welcome! I'm Gabriel, a PhD student for the Tri-Institutional Computational Biology & Medicine program at Cornell, Memorial Sloan Kettering and Rockefeller. Previously, I was a Computational Postgraduate Associate in [Dr. Hattie Chung's lab](https://www.hattiechunglab.bio/) at the Yale School of Medicine.
+I am a PhD student in the [Tri-Institutional Computational Biology & Medicine](https://compbio.triiprograms.org/) program across Cornell University, Memorial Sloan Kettering Cancer Center, and The Rockefeller University. Previously, I was a Computational Postgraduate Associate in [Dr. Hattie Chung's lab](https://www.hattiechunglab.bio/) at the Yale School of Medicine.
 
-I hold an MSc in Computer Science from the University of California, Irvine, and a BSc in Computer Science from the University of São Paulo, Brazil. My research specializes in geometric and generative machine learning for spatial and single-cell biology.
+I hold an MSc in Computer Science from the University of California, Irvine (advised by [Prof. Xiaohui Xie](https://ics.uci.edu/~xhx/)), and a BSc in Computer Science from the University of São Paulo, Brazil.
 
-In my free time, I enjoy coding in Rust, solving [Advent of Code](https://adventofcode.com), and configuring [NeoVim](https://github.com/gabrie-l/vim-config).
+My research specializes in **geometric and generative machine learning** for **spatial and single-cell biology**.
+
+Outside of research, I enjoy writing Rust, solving [Advent of Code](https://adventofcode.com), and tinkering with [Neovim](https://github.com/gabrie-l/nvim_config).

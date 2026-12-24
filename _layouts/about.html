@@ -3,75 +3,127 @@ layout: default
 ---
 
 <!-- about.html -->
-      <div class="post">
-        <header class="post-header">
-          <h1 class="post-title">
-            {% if site.title == "blank" -%}<span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
-          </h1>
-          <p class="desc">{{ page.subtitle }}</p>
-        </header>
+<div class="post">
+  <section class="about-hero">
+    <div class="about-hero-body">
+      <header class="about-hero-header">
+        <h1 class="post-title">
+          {% if site.title == "blank" -%}<span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
+        </h1>
+        {% if page.subtitle %}
+        <p class="desc">{{ page.subtitle }}</p>
+        {% endif %}
+      </header>
 
-        <article>
-          {% if page.profile -%}
-          <div class="profile float-{%- if page.profile.align == 'left' -%}left{%- else -%}right{%- endif -%}">
-            {%- if page.profile.image %}
-              {%- assign profile_image_path = page.profile.image | prepend: 'assets/img/' -%}
+      <div class="about-bio">
+        {{ content }}
+      </div>
 
-              {% if page.profile.image_circular %}
-                {%- assign profile_image_class = "img-fluid z-depth-1 rounded-circle" -%}
-              {% else %}
-                {%- assign profile_image_class = "img-fluid z-depth-1 rounded" -%}
-              {% endif %}
+      <div class="about-quick-links">
+        {%- if site.email -%}
+        <a class="quick-link-pill" href="mailto:{{ site.email | encode_email }}">
+          <i class="fa-solid fa-envelope"></i> Email
+        </a>
+        {%- endif -%}
+        {%- if site.github_username -%}
+        <a class="quick-link-pill" href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        {%- endif -%}
+        {%- if site.linkedin_username -%}
+        <a class="quick-link-pill" href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-linkedin"></i> LinkedIn
+        </a>
+        {%- endif -%}
+        <a class="quick-link-pill" href="{{ '/assets/pdf/gabriel_de_araujo_CV.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-file-pdf"></i> CV (PDF)
+        </a>
+      </div>
 
-              {% include figure.html
-              path=profile_image_path
-              class=profile_image_class
-              alt=page.profile.image
-              cache_bust=true -%}
-            {% endif -%}
-            {%- if page.profile.more_info %}
-            <div class="more-info">
-              {{ page.profile.more_info }}
-            </div>
-            {%- endif %}
-          </div>
-          {%- endif %}
+      {% if page.research_areas %}
+      <div class="research-focus">
+        <div class="research-focus-label">Research Focus</div>
+        <div class="research-tags">
+          {% for area in page.research_areas %}
+          <span class="research-tag">{{ area }}</span>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+    </div>
 
-          <div class="clearfix">
-            {{ content }}
-          </div>
+    {% if page.profile -%}
+    <aside class="about-hero-media">
+      <div class="profile-card">
+        {%- if page.profile.image %}
+          {%- assign profile_image_path = page.profile.image | prepend: 'assets/img/' -%}
+          {% if page.profile.image_circular %}
+            {%- assign profile_image_class = "img-fluid z-depth-1 rounded-circle" -%}
+          {% else %}
+            {%- assign profile_image_class = "img-fluid z-depth-1 rounded" -%}
+          {% endif %}
+          {% include figure.html
+          path=profile_image_path
+          class=profile_image_class
+          alt="Gabriel Araujo"
+          cache_bust=true -%}
+        {% endif -%}
+        {%- if page.profile.more_info %}
+        <div class="more-info">
+          {{ page.profile.more_info }}
+        </div>
+        {%- endif %}
+      </div>
+    </aside>
+    {%- endif %}
+  </section>
 
-          <!-- News -->
-          {% if page.news and site.announcements.enabled -%}
-            <h2><a href="{{ '/news/' | relative_url }}" style="color: inherit;">news</a></h2>
-            {%- include news.html limit=true %}
-          {%- endif %}
+  <!-- News -->
+  {% if page.news and site.announcements.enabled -%}
+  <section class="home-section">
+    <div class="section-heading">
+      <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
+      {% assign news_count = site.news | size %}
+      {% if news_count > 3 %}
+      <a class="section-more" href="{{ '/news/' | relative_url }}">All news &rarr;</a>
+      {% endif %}
+    </div>
+    {%- include news.html limit=true %}
+  </section>
+  {%- endif %}
 
-          <!-- Latest posts -->
-          {% if page.latest_posts -%}
-            <h2><a href="{{ '/blog/' | relative_url }}" style="color: inherit;">latest posts</a></h2>
-            {%- include latest_posts.html %}
-          {%- endif %}
+  <!-- Latest posts -->
+  {% if page.latest_posts -%}
+  <section class="home-section">
+    <div class="section-heading">
+      <h2><a href="{{ '/blog/' | relative_url }}">Latest Posts</a></h2>
+    </div>
+    {%- include latest_posts.html %}
+  </section>
+  {%- endif %}
 
-          <!-- Selected papers -->
-          {% if page.selected_papers -%}
-            <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">selected publications</a></h2>
-            {%- include selected_papers.html %}
-          {%- endif %}
+  <!-- Selected papers -->
+  {% if page.selected_papers -%}
+  <section class="home-section">
+    <div class="section-heading">
+      <h2><a href="{{ '/publications/' | relative_url }}">Selected Publications</a></h2>
+      <a class="section-more" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
+    </div>
+    {%- include selected_papers.html %}
+  </section>
+  {%- endif %}
 
-          <!-- Social -->
-          {%- if page.social %}
-            <div class="social">
-              <div class="contact-icons">
-                {% include social.html %}
-              </div>
-
-              <div class="contact-note">
-                {{ site.contact_note }}
-              </div>
-
-            </div>
-          {%- endif %}
-        </article>
-
+  <!-- Social -->
+  {%- if page.social %}
+  <div class="social">
+    <div class="contact-icons">
+      {% include social.html %}
+    </div>
+    {% if site.contact_note %}
+    <div class="contact-note">
+      {{ site.contact_note }}
+    </div>
+    {% endif %}
+  </div>
+  {%- endif %}
 </div>

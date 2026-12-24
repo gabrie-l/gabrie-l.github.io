@@ -3,87 +3,103 @@
   contents:
     - name: Full Name
       value: Gabriel Miranda de Araujo
+    - name: Affiliation
+      value: PhD Student, Tri-Institutional Computational Biology & Medicine Program (Cornell University, Memorial Sloan Kettering Cancer Center, The Rockefeller University)
     - name: Email
-      value: gabrielmidar@gmail.com
-    - name: Languages
-      value: Portuguese (Native), English (Fluent), Spanish (Fluent)
+      value: <a href="mailto:gabrielmidar@gmail.com">gabrielmidar@gmail.com</a>
+    - name: Methods & Domains
+      value: Machine Learning, Computational Biology, Geometric Deep Learning, Generative Modeling, Spatial Transcriptomics, Computer Vision
+    - name: Frameworks & Systems
+      value: PyTorch, JAX, TensorFlow, Keras, Linux, HPC, SLURM
     - name: Programming Languages
       value: Python, Rust, Bash, C, C++, Java, R
-    - name: Technical Skills
-      value: Machine Learning, Computational Biology, Computer Vision, PyTorch, JAX, Linux, CLI, SLURM, TensorFlow, Keras
+    - name: Languages
+      value: Portuguese (Native), English (Fluent), Spanish (Fluent)
+
+- title: Research Summary
+  type: list
+  contents:
+    - "Computational biologist and computer scientist specializing in geometric and generative machine learning for spatial and single-cell biology. Experienced in developing scalable graph-based and multimodal deep learning methods for spatial transcriptomics, computational pathology, and biomedical imaging."
 
 - title: Education
   type: time_table
   contents:
+    - title: PhD in Computational Biology & Medicine
+      institution: Tri-Institutional Program (Cornell University, Memorial Sloan Kettering Cancer Center, The Rockefeller University)
+      year: 2026 - Present
+      location: New York, NY
     - title: MSc in Computer Science
       institution: University of California, Irvine
       year: 2022 - 2024
+      location: Irvine, CA
       description:
         - "GPA: 3.96/4.0"
     - title: BSc in Computer Science
       institution: University of São Paulo
       year: 2017 - 2021
+      location: São Paulo, Brazil
       description:
         - "GPA: 8.0/10.0"
-        - "Awarded Undergraduate Research Fellowship from Brazilian National Council for Scientific and Technological Development (CNPq)"
+        - "Fellowship: Undergraduate Research Fellowship, Brazilian National Council for Scientific and Technological Development (CNPq)"
 
-- title: Experience
+- title: Research Experience
   type: time_table
   contents:
     - title: Computational Postgraduate Associate
       institution: Yale School of Medicine
-      year: 2024 - Pres.
+      year: 2024 - 2026
+      location: New Haven, CT
       description:
-        - "Supervised by PI: Hattie Chung, PhD"
-        - 'Developed a novel algorithm, MIND, a geometric deep learning framework that infers single-cell metabolic rates and spatial metabolic "divisions of labor" using transcriptomics and spatial coordinates; incorporates Kirchhoff''s law to enforce energy-balanced reaction constraints. First author paper in preparation.'
-        - "Trained MIND on 1 million spatial spots across human and mouse tissues (brain, liver, heart, ovary), achieving >1000x speedup over existing methods (Compass)."
-        - "Developed a novel graph-based metric for quantifying cell-cell metabolic cooperation, identifying spatially organized tasks shared across cells."
-        - "Co-developing a multi-instance learning (MIL) framework to integrate MOVAT, Sirius Red, and H&E whole-slide images (150 patients). Aligning >5M patches across stains using graph optimal transport and pathology foundation models (CONCH, UNI)."
-        - "Contributed to lab projects through analysis of bulk, single-cell RNA-seq and spatial transcriptomics (10X Visium, Slide-seqV2, Stereo-seq) datasets."
-        - "Led bi-weekly single-cell machine learning methods subgroup. Discussions involved methods for trajectory inference, tissue motif detection and multi-omics integration architectures."
-        - "Mentored 5 undergraduate lab members on single-cell analysis techniques, Pytorch-based neural networks, Bash, HPC and SLURM basic usage."
+        - "Advisor: <a href='https://www.hattiechunglab.bio/'>Hattie Chung, PhD</a>"
+        - "Developed a geometric machine learning framework to model cellular metabolism from spatial transcriptomics, uncovering spatially organized metabolic collaborations across tissue microenvironments."
+        - "Co-developed a multi-instance learning (MIL) framework integrating MOVAT, Sirius Red, and H&E whole-slide images across 150 patients, aligning >5M patches across stains using graph optimal transport and pathology foundation models (CONCH, UNI)."
+        - "Contributed to collaborative lab projects through analysis of bulk RNA-seq, single-cell RNA-seq, and spatial transcriptomics (10X Visium, Slide-seqV2, Stereo-seq) datasets."
+        - "Led the bi-weekly single-cell machine learning methods subgroup, covering trajectory inference, tissue motif detection, and multi-omics integration architectures."
+        - "Mentored 5 undergraduate lab members in single-cell analysis workflows, PyTorch-based neural networks, Bash, HPC, and SLURM."
     - title: Master's Graduate Student Researcher
-      institution: Donald Bren School of Information & Computer Science
+      institution: Donald Bren School of Information & Computer Science, UC Irvine
       year: 2023 - 2024
+      location: Irvine, CA
       description:
-        - "Supervised by PI: Xiaohui Xie, PhD"
-        - "Co-first author of CoMA, a multi-modal generative model integrating masked transformers, VQ-VAEs, and language agents for controllable 3D human motion generation. Accepted at AAAI 2026."
+        - "Advisor: <a href='https://ics.uci.edu/~xhx/'>Xiaohui Xie, PhD</a>"
+        - 'Co-first author of <a href="https://ojs.aaai.org/index.php/AAAI/article/view/37878"><em>CoMA</em></a>, a multi-modal generative model integrating masked transformers, VQ-VAEs, and language agents for controllable 3D human motion generation (<strong>Published at AAAI 2026</strong>).'
         - "Developed a deep learning method for registering 576 T1-weighted 3D volumetric brain MRI scans using vision transformers and gradient-based optimization."
-        - "Mentored 4 undergraduate exchange students in multi-modal agent integration, VQ-VAEs, bash usage, and masked-transformer models."
-    - title: Undergraduate Researcher Senior thesis
-      institution: Institute of Mathematics and Statistics (IME) - USP
+        - "Mentored 4 undergraduate exchange students in multi-modal agent integration, VQ-VAEs, Bash, and masked-transformer models."
+    - title: Undergraduate Researcher — Senior Thesis
+      institution: Institute of Mathematics and Statistics (IME), University of São Paulo
       year: 2020 - 2021
+      location: São Paulo, Brazil
       description:
-        - "Supervised by PI: Paulo Miranda, PhD"
-        - "Developed a graph-based computer vision algorithm for medical image segmentation from MRIs, e.g. anatomical features in cross sections of the wrist, implemented in C/C++ with OpenMP parallelization."
-        - "Applied graph-based Unsupervised Oriented Image Foresting Transform and Min-tree data structure to create and modify super-pixel hierarchy graphs in images."
+        - "Advisor: Paulo Miranda, PhD"
+        - "Developed a graph-based computer vision algorithm for medical image segmentation of wrist MRI cross-sections, implemented in C/C++ with OpenMP parallelization."
+        - "Applied the Unsupervised Oriented Image Foresting Transform and Min-tree data structures to construct and modify hierarchical super-pixel graphs."
     - title: Undergraduate Researcher
-      institution: Signal Processing Laboratory (LPS) - USP
+      institution: Signal Processing Laboratory (LPS), University of São Paulo
       year: 2019 - 2020
+      location: São Paulo, Brazil
       description:
-        - "Supervised by PI: Hae Yong Kim, Ph.D"
-        - "Evaluated the transfer learning performance of breast cancer detection CNN model from mammogram images trained older patients to 135 orthogonal younger patients (<40y.o) from our partner hospital (ICESP)."
-        - "Led weekly discussion with oncologists and radiologists for qualitative model performance evaluation."
+        - "Advisor: Hae Yong Kim, PhD"
+        - "Evaluated the transfer learning performance of a breast cancer detection CNN trained on older patients' mammograms across 135 younger patients (<40 y.o.) from partner hospital ICESP."
+        - "Led weekly qualitative evaluation discussions with oncologists and radiologists."
     - title: Undergraduate Researcher
-      institution: Institute of Mathematics and Statistics (IME) - USP
+      institution: Institute of Mathematics and Statistics (IME), University of São Paulo
       year: 2018 - 2019
+      location: São Paulo, Brazil
       description:
-        - "Supervised by PI: Roberto Hirata, PhD"
-        - "Developed CNN and custom dataset (1.6K images) for urban electrical wiring detection using GeoPandas, Django, Keras and TensorFlow."
+        - "Advisor: Roberto Hirata, PhD"
+        - "Developed a CNN and custom dataset (1.6K images) for urban electrical wiring detection using GeoPandas, Django, Keras, and TensorFlow."
 
 - title: Publications and Conference Proceedings
   type: list
   contents:
-    - "<b>Gabriel De Araujo</b>, David van Dijk, Purushottam Dixit, Hattie Chung. MIND: Metabolic Inference of Niches through graph Diffusion. <i>In preparation.</i>"
-    - "Shanlin Sun*, Jiaqi Xu*, <b>Gabriel De Araujo</b>*, Shenghan Zhou*, Hanwen Zhang, Ziheng Huang, Chenyu You, Xiaohui Xie. CoMA: Compositional Human Motion Generation with Multi-modal Agents. <i>AAAI 2026.</i>"
-    - "<b>Gabriel De Araujo</b>, Shanlin Sun, Xiaohui Xie. Adaptive Image Registration: A Hybrid Approach Integrating Deep Learning and Optimization Functions for Enhanced Precision. <i>arXiv:2311.15497 (2023).</i>"
-    - "Daniel Gustavo Pellacani Petrini, Gabriel Vansuita Valente, Carlos Shimizu, Rosimeire Aparecida Roela, <b>Gabriel Miranda de Araújo</b>, Tatiana Cardoso de Mello Tucunduva, Maria A. A. Koike Folgueira, and Hae Yong Kim. Evaluation of an AI system for breast cancer screening in mammograms of young women <i>Journal of Clinical Oncology (2020).</i>"
+    - 'Shanlin Sun*, Jiaqi Xu*, <b>Gabriel de Araujo</b>*, Shenghan Zhou*, Hanwen Zhang, Ziheng Huang, Chenyu You, and Xiaohui Xie. <a href="https://ojs.aaai.org/index.php/AAAI/article/view/37878"><b>CoMA: Compositional Human Motion Generation with Multi-modal Agents</b></a>. <i>Proceedings of the AAAI Conference on Artificial Intelligence (AAAI 2026)</i>, Vol. 40, No. 11, pp. 9206–9214. <span class="text-muted">(*Equal contribution)</span>'
+    - 'Daniel Gustavo Pellacani Petrini, Gabriel Vansuita Valente, Carlos Shimizu, Rosimeire Aparecida Roela, <b>Gabriel Miranda de Araújo</b>, Tatiana Cardoso de Mello Tucunduva, Maria A. A. Koike Folgueira, and Hae Yong Kim. <a href="https://doi.org/10.1200/JCO.2020.38.15_suppl.e14068"><b>Evaluation of an AI system for breast cancer screening in mammograms of young women</b></a>. <i>Journal of Clinical Oncology</i>, 38(15_suppl), e14068 (2020).'
 
-- title: Selected Talks and Posters
+- title: Selected Talks and Poster Presentations
   type: list
   contents:
-    - '<span class="font-weight-bold">Quantiative Biology/Physics, Engineering and Biology Symposium</span><br>Poster presentation on MIND. Hosted by the Program in Physics, Engineering and Biology (PEB). (April 2026)'
-    - '<span class="font-weight-bold">Yale Cardiovascular Research Center - Research In Progress Talks Series</span><br>Oral presentation on MIND to the Internal Medicine Department. Hosted by the YCVRC. (April 2026)'
-    - '<span class="font-weight-bold">Yale Research Synergy Forum on Cardiovascular Disease and Inflammation</span><br>Oral presentation on MIND to 50 PIs. Hosted by the Yale School of Medicine Dean''s Office. (August 2025)'
-    - '<span class="font-weight-bold">Program in Physics, Engineering and Biology (PEB) Seminar</span><br>Oral presentation on MIND to graduate students, postdocs, and faculty. (February 2025)'
-    - '<span class="font-weight-bold">InterSCity Workshop, USP</span><br>Oral presentation on wire detection CNN model to graduate students, postdocs, and faculty. (February 2019)'
+    - '<span class="font-weight-bold">Quantitative Biology / Physics, Engineering and Biology Symposium</span> <span class="text-muted">(May 2026)</span><br>Poster presentation on geometric machine learning for spatial-metabolic tissue modeling. Hosted by the Program in Physics, Engineering and Biology (PEB), Yale University.'
+    - '<span class="font-weight-bold">Yale Cardiovascular Research Center — Research In Progress Talks Series</span> <span class="text-muted">(April 2026)</span><br>Oral presentation on geometric machine learning for spatial metabolism to the Department of Internal Medicine. Hosted by the YCVRC.'
+    - '<span class="font-weight-bold">Yale Research Synergy Forum on Cardiovascular Disease and Inflammation</span> <span class="text-muted">(August 2025)</span><br>Oral presentation on spatial-metabolic modeling to 50 faculty PIs. Hosted by the Yale School of Medicine Dean''s Office.'
+    - '<span class="font-weight-bold">Program in Physics, Engineering and Biology (PEB) Seminar</span> <span class="text-muted">(February 2025)</span><br>Oral presentation on geometric machine learning for spatial biology to graduate students, postdocs, and faculty.'
+    - '<span class="font-weight-bold">InterSCity Workshop, University of São Paulo</span> <span class="text-muted">(February 2019)</span><br>Oral presentation on CNN-based infrastructure detection to graduate students, postdocs, and faculty.'
